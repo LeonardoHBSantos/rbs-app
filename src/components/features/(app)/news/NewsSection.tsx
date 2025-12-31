@@ -31,7 +31,7 @@ export async function NewsSection({ categoryId, title }: NewsSectionProps) {
     .limit(5);
 
   const news: News[] =
-    data?.map((notice: DbNewsArticle) => toCamelCase(notice)) || [];
+    data?.map((notice) => toCamelCase(notice)) || [];
 
   if (news.length === 0) {
     return null;

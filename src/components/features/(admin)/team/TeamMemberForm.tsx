@@ -101,7 +101,7 @@ export function TeamMemberForm({ member }: TeamMemberFormProps) {
   };
 
   return (
-    <Stack component="form" onSubmit={form.onSubmit(handleSubmit)} pb="xl">
+    <form onSubmit={form.onSubmit(handleSubmit)}>
       <Group align="flex-end" gap="md">
         <Avatar src={imagePreview} size="xl" radius="md" />
         <FileInput
@@ -205,6 +205,6 @@ export function TeamMemberForm({ member }: TeamMemberFormProps) {
           {member ? "Salvar Alterações" : "Adicionar Membro"}
         </Button>
       </Group>
-    </Stack>
+    </form>
   );
 }

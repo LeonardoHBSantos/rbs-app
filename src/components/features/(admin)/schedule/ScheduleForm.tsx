@@ -109,7 +109,7 @@ export function ScheduleForm({ program }: ScheduleFormProps) {
   };
 
   return (
-    <Stack component="form" onSubmit={form.onSubmit(handleSubmit)}>
+    <form onSubmit={form.onSubmit(handleSubmit)}>
       <TextInput
         label="Nome do Programa"
         placeholder="Ex: Manhã Show"
@@ -170,6 +170,6 @@ export function ScheduleForm({ program }: ScheduleFormProps) {
           {program ? "Salvar Alterações" : "Adicionar Programa"}
         </Button>
       </Group>
-    </Stack>
+    </form>
   );
 }

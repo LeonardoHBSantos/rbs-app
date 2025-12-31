@@ -35,11 +35,9 @@ import { Logo } from "../core/Logo";
 const navLinks = [
   { href: "/admin", label: "Visão Geral", icon: LayoutDashboard },
   { href: "/admin/news", label: "Notícias e Cat.", icon: Newspaper },
-  { href: "/admin/lives", label: "Lives (YouTube)", icon: Youtube },
   { href: "/admin/schedule", label: "Programação Rádio", icon: Calendar },
   { href: "/admin/team", label: "Equipe (Locutores)", icon: Users },
   { href: "/admin/raffles", label: "Sorteios", icon: Gift },
-  { href: "/admin/ads", label: "Anúncios (Banners)", icon: BadgePercent },
   { href: "/admin/settings", label: "Config. da Rádio", icon: Settings },
 ];
 

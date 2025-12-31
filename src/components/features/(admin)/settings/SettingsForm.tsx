@@ -69,7 +69,7 @@ export function SettingsForm({ settings }: SettingsFormProps) {
   };
 
   return (
-    <Stack component="form" onSubmit={form.onSubmit(handleSubmit)} pb="xl">
+    <form onSubmit={form.onSubmit(handleSubmit)}>
       <Title order={3}>Configurações Gerais</Title>
 
       <Fieldset legend="Dados da Rádio">
@@ -154,6 +154,6 @@ export function SettingsForm({ settings }: SettingsFormProps) {
           Salvar Configurações
         </Button>
       </Group>
-    </Stack>
+    </form>
   );
 }

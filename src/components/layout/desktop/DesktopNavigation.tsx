@@ -1,7 +1,7 @@
 "use client";
 
 import { Box, Container, Group, UnstyledButton, Text } from "@mantine/core";
-import { Home, Newspaper, Radio, Gift, Info } from "lucide-react";
+import { Home, Newspaper, Gift, Info, Radio } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";

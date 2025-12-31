@@ -3,12 +3,10 @@ import { Stack } from "@mantine/core";
 import { Suspense } from "react";
 import {
   AdCarouselSkeleton,
-  LivePreviewSkeleton,
   NewsPreviewSkeleton,
   RafflePreviewSkeleton,
 } from "@/components/features/(app)/home/skeletons";
 import { AdCarousel } from "@/components/features/(app)/home/AdCarousel.Server";
-import { LiveSection } from "@/components/features/(app)/live/LiveSection";
 import { NewsSection } from "@/components/features/(app)/news/NewsSection";
 import { RafflesSection } from "@/components/features/(app)/raffles/RafflesSection";
 
@@ -17,10 +15,6 @@ export default function HomePage() {
     <Stack gap="md">
       <Suspense fallback={<AdCarouselSkeleton />}>
         <AdCarousel />
-      </Suspense>
-
-      <Suspense fallback={<LivePreviewSkeleton />}>
-        <LiveSection />
       </Suspense>
 
       <Suspense

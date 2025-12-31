@@ -3,21 +3,21 @@
 
 import Link from "next/link";
 import { UnstyledButton, Stack, Text, Group, Box } from "@mantine/core";
-import { Home, Newspaper, Gift, Radio, Info } from "lucide-react";
+import { Home, Newspaper, Gift, Info } from "lucide-react";
 import {
   forwardRef,
   useState,
   useRef,
-  useLayoutEffect, // Usamos useLayoutEffect para medições de DOM
+  useLayoutEffect,
+  Ref, // Usamos useLayoutEffect para medições de DOM
 } from "react";
 import { useResizeObserver } from "@mantine/hooks"; // Para recalcular em resize
 
-// Nossos 5 itens. "Home" é o item central.
+// Nossos 4 itens. "Home" é o item central.
 const navItems = [
   { id: "news", href: "/news", icon: Newspaper, label: "News" },
   { id: "raffles", href: "/raffles", icon: Gift, label: "Raffles" },
   { id: "home", href: "/", icon: Home, label: "Home" }, // Item Central (FAB)
-  { id: "live", href: "/live", icon: Radio, label: "Live" },
   { id: "about", href: "/about", icon: Info, label: "About" },
 ];
 
@@ -127,15 +127,13 @@ const NavItem = forwardRef<HTMLButtonElement, NavItemProps>(
 
     return (
       <UnstyledButton
-        ref={ref} // 8. Anexa a ref
+        ref={ref as Ref<HTMLAnchorElement> | undefined}
         component={Link}
         href={item.href}
-        // 9. REMOVIDO: O fundo branco agora é controlado pela pílula deslizante
-        // bg={isActive ? "white" : "transparent"}
         mx={8}
         py={8}
         style={{
-          zIndex: 2, // Garante que o texto e ícone fiquem SOBRE a pílula
+          zIndex: 2,
           flexBasis: "20%",
           borderRadius: "var(--mantine-radius-xl)",
         }}

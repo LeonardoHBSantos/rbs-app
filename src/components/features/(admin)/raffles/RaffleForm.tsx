@@ -105,7 +105,7 @@ export function RaffleForm({ raffle }: RaffleFormProps) {
   };
 
   return (
-    <Stack component="form" onSubmit={form.onSubmit(handleSubmit)}>
+    <form onSubmit={form.onSubmit(handleSubmit)}>
       <TextInput
         label="Título"
         placeholder="Sorteio de..."
@@ -166,6 +166,6 @@ export function RaffleForm({ raffle }: RaffleFormProps) {
           {raffle ? "Salvar Alterações" : "Criar Sorteio"}
         </Button>
       </Group>
-    </Stack>
+    </form>
   );
 }
